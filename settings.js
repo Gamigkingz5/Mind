@@ -1,6 +1,6 @@
 const settings = {
     "minecraft_version": "auto", // or specific version like "1.21.6"
-    "host": "bhujiakhao.playserver.pro", // or "localhost", "your.ip.address.here"
+    "host": "51.91.219.185", // or "localhost", "bhujiakhao.playserver.pro"
     "port": 31737, // set to -1 to automatically scan for open ports
     "auth": "offline", // or "microsoft"
 
